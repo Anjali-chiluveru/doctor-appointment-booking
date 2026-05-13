@@ -1,0 +1,49 @@
+doctor-appointment/
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── DoctorCard.jsx
+│   │   │   └── AppointmentForm.jsx
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── Doctors.jsx
+│   │   │   ├── Login.jsx
+│   │   │   ├── Register.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   └── Appointments.jsx
+│   │   ├── context/
+│   │   ├── api/
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   ├── package.json
+│   └── vite.config.js
+│
+├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── doctorController.js
+│   │   └── appointmentController.js
+│   ├── middleware/
+│   │   └── authMiddleware.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Doctor.js
+│   │   └── Appointment.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── doctorRoutes.js
+│   │   └── appointmentRoutes.js
+│   ├── server.js
+│   ├── .env
+│   └── package.json
+│
+├── README.md
+└── .gitignore
